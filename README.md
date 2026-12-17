@@ -11,3 +11,7 @@ TASK 2 DONE ON 15TH NOVEMBER, 2026
 
 TASK 3 DONE ON 25TH NOVEMBER, 2026
 /python: Self balancing AVL Tree implimentation, insertion of 44 in the tree and visual console tree printing
+
+TASK 4 DONE ON 17TH DECEMBER, 2026
+/cpp: A working program that impliments BFS and DFS.
+Also Added a File (Algorithm) to show the algorithms to implement BFS and DFS

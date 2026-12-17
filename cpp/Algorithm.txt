@@ -1,0 +1,25 @@
+
+(i) Write an algorithm to learn BFS and DFS
+a) BFS (Graph G, StartVertex s):
+1. Create a boolean array visited[] initialized to false for all vertices.
+2. Create an empty queue Q.
+3. Mark s as visited: visited[s] = true.
+4. Enqueue s into Q.
+5. While Q is not empty:
+     a. u = dequeue(Q)
+     b. Print (or process) u
+     c. For each neighbor v of u in G:
+          If visited[v] is false:
+               Mark v as visited: visited[v] = true
+               Enqueue v into Q
+
+b) DFS(Graph G, StartVertex s):
+1. Create a boolean array visited[] initialized to false for all vertices.
+2. Call DFS_Visit(G, s, visited).
+
+Algorithm DFS_Visit(Graph G, Vertex u, visited[]):
+1. Mark u as visited: visited[u] = true.
+2. Print (or process) u.
+3. For each neighbor v of u in G:
+     If visited[v] is false:
+          DFS_Visit(G, v, visited)
